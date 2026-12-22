@@ -66,6 +66,67 @@ cv:
         highlights:
           - Covers descriptive and inferential statistics for data analysis, combining theory with hands-on practice in R and Python — summarizing data, conducting hypothesis tests, and applying statistical analyses.
 
+    Publications:
+      - title: "Steering Gendered and Gender-Neutral Generation in Language Models Through Neuron-Level Interventions"
+        date: 2027
+        publisher: AAAI 2027
+        url: https://arxiv.org/abs/2605.30717
+        summary: "Zhiwen You, **Nafiseh Nikeghbal**, Jana Diesner"
+
+      - title: "Who Flips? Self- and Cross-Model Counterarguments Reveal Answer Instability in LLMs"
+        date: 2026
+        publisher: Findings of EMNLP 2026
+        url: https://arxiv.org/abs/2606.16011
+        summary: "**Nafiseh Nikeghbal**, Amir Hossein Kargaran, Shaghayegh Kolli, Jana Diesner"
+
+      - title: "StylisticBias: A Few Human Visual Cues Drive Most Social Bias in MLLMs"
+        date: 2026
+        publisher: AI for Good Workshop (AI4GOOD) at ICML 2026
+        url: https://github.com/timo-cavelius/StylisticBias
+        summary: "Shaghayegh Kolli, Timo Cavelius, **Nafiseh Nikeghbal**, Samantha Dalal, Jana Diesner"
+
+      - title: "GlotOCR Bench: OCR Models Still Struggle Beyond a Handful of Unicode Scripts"
+        date: 2026
+        publisher: Preprint
+        url: https://arxiv.org/abs/2604.12978
+        summary: "Amir Hossein Kargaran, **Nafiseh Nikeghbal**, Jana Diesner, François Yvon, Hinrich Schütze"
+
+      - title: "Insights from the ICLR Peer Review and Rebuttal Process"
+        date: 2025
+        publisher: Preprint
+        url: https://arxiv.org/abs/2511.15462
+        summary: "Amir Hossein Kargaran, **Nafiseh Nikeghbal**, Jing Yang, Nedjma Ousidhoum"
+
+      - title: "MEXA: Multilingual Evaluation of English-Centric LLMs via Cross-Lingual Alignment"
+        date: 2025
+        publisher: Findings of ACL 2025
+        url: https://aclanthology.org/2025.findings-acl.1385/
+        summary: "Amir Hossein Kargaran, Ali Modarressi, **Nafiseh Nikeghbal**, Jana Diesner, François Yvon, Hinrich Schütze"
+
+      - title: "CoBia: Constructed Conversations Can Trigger Otherwise Concealed Societal Biases in LLMs"
+        date: 2025
+        publisher: EMNLP 2025 (Oral presentation)
+        url: https://aclanthology.org/2025.emnlp-main.84/
+        summary: "**Nafiseh Nikeghbal**, Amir Hossein Kargaran, Jana Diesner"
+
+      - title: "GIRT-Model: Automated Generation of Issue Report Templates"
+        date: 2024
+        publisher: IEEE/ACM MSR 2024
+        url: https://github.com/kargaranamir/GIRT-Model
+        summary: "**Nafiseh Nikeghbal**, Amir Hossein Kargaran, Abbas Heydarnoori"
+
+      - title: "GIRT-Data: Sampling GitHub Issue Report Templates"
+        date: 2023
+        publisher: IEEE/ACM MSR 2023
+        url: https://github.com/kargaranamir/GIRT-Data
+        summary: "**Nafiseh Nikeghbal**, Amir Hossein Kargaran, Abbas Heydarnoori, Hinrich Schütze"
+
+      - title: "MenuCraft: Interactive Menu System Design with Large Language Models"
+        date: 2023
+        publisher: Preprint
+        url: https://arxiv.org/abs/2303.04496
+        summary: "Amir Hossein Kargaran, **Nafiseh Nikeghbal**, Abbas Heydarnoori, Hinrich Schütze"
+
     Honors and Awards:
       - title: Ranked 2nd in M.Sc. cumulative GPA (Software Engineering, SUT)
         date: 2024
